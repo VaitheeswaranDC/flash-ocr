@@ -1,0 +1,5 @@
+{
+  "name": "FlashOCR",
+  "description": "A lightning-fast, AI-powered OCR tool that converts images and PDFs to text with Excel export capabilities.",
+  "requestFramePermissions": []
+}
